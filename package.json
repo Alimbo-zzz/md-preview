@@ -3,14 +3,28 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node init.js && next dev",
+    "build": "node init.js && next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.7.0",
+    "chokidar": "^4.0.3",
+    "directory-tree": "^3.5.2",
+    "fast-glob": "^3.3.3",
+    "framer-motion": "^12.9.2",
+    "gray-matter": "^4.0.3",
+    "next": "15.3.1",
+    "normalize.css": "^8.0.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "next": "15.3.1"
+    "react-redux": "^9.2.0",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1",
+    "remark-wiki-link": "^2.0.1",
+    "sass": "^1.87.0",
+    "swiper": "^11.2.6",
+    "unist-util-visit": "^5.0.0"
   }
 }
